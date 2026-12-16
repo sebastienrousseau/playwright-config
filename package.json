@@ -54,7 +54,7 @@
   },
   "sideEffects": false,
   "devDependencies": {
-    "@sebastienrousseau/config-kit": "^0.0.10"
+    "@sebastienrousseau/config-kit": "^0.0.12"
   },
   "configKit": {
     "shape": "object",
